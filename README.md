@@ -1,15 +1,19 @@
 # wildPwn - WildFly Exploitation Tool
 It is a tool for WildFly. Tool can be used to brute force or shell deploy. *wildPwn.war* contains modified Laudanum Shell. *userList.txt* contains common usernames and *passList.txt* contains common passwords.
 
+## Credits
+- Original project by **hlldz**
+- Python 3 version by **Vincent Yiu (@vysecurity) - SYON Security**
+
 # Usage
 Bruteforce
 ```
-python wildPwn.py -m brute --target <TARGET> -user <USERNAME LIST> -pass <PASSWORD LIST> 
+python3 wildPwn.py -m brute --target <TARGET> -user <USERNAME LIST> -pass <PASSWORD LIST> 
 ```
 
 Shell Deploy
 ```
-python wildPwn.py -m deploy --target <TARGET> --port <PORT> -u <USERNAME> -p <PASSWORD>
+python3 wildPwn.py -m deploy --target <TARGET> --port <PORT> -u <USERNAME> -p <PASSWORD>
 ```
 
 # Details
